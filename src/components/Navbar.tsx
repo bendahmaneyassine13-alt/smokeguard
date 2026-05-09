@@ -66,14 +66,15 @@ export function Navbar() {
             href="https://drive.google.com/file/d/1ZfL-5jKRic679Le76CTQo_zV_vzPVNKn/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden md:flex items-center gap-1.5 px-4 py-2.5 text-[13px] font-semibold tracking-wide rounded-xl border border-primary/30 text-[#E8EDF5] bg-primary/5 hover:bg-primary/15 transition-all"
+            className="flex items-center justify-center gap-1.5 px-3 py-2 sm:px-4 sm:py-2.5 h-[36px] sm:h-[42px] text-[12px] sm:text-[13px] font-semibold tracking-wide rounded-lg border border-primary/30 text-[#E8EDF5] bg-primary/5 hover:bg-primary/15 transition-all"
           >
             <Download className="w-4 h-4 text-primary" />
-            Télécharger l'APK
+            <span className="hidden sm:inline">Télécharger l'APK</span>
+            <span className="sm:hidden">APK</span>
           </a>
           <a
             href="#order"
-            className="hidden md:flex btn-primary-app px-5 py-2.5 text-[13px]"
+            className="flex items-center justify-center gap-1.5 px-3 py-2 sm:px-4 sm:py-2.5 h-[36px] sm:h-[42px] text-[12px] sm:text-[13px] font-bold tracking-wide rounded-lg bg-[#00D26A] text-black hover:bg-[#00b85e] hover:-translate-y-[1px] hover:shadow-[0_8px_24px_rgba(0,210,106,0.35)] transition-all"
           >
             Commander
           </a>
