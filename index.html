@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>Système d'Alarme Incendie Arduino</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script src="//code.tidio.co/szamydaqiopndwgte3oup8ca1qkbl9i9.js" async></script>
+    <script>
+      // Tidio multi-language: auto-detect French or Arabic from browser
+      (function () {
+        var supportedLangs = ['fr', 'ar'];
+        var browserLang = (navigator.language || navigator.userLanguage || 'fr').toLowerCase().split('-')[0];
+        var lang = supportedLangs.includes(browserLang) ? browserLang : 'fr';
+
+        function applyTidioLang() {
+          if (window.tidioChatApi && typeof window.tidioChatApi.setLanguage === 'function') {
+            window.tidioChatApi.setLanguage(lang);
+            // Enable RTL for Arabic
+            if (lang === 'ar') {
+              var iframe = document.getElementById('tidio-chat-iframe');
+              if (iframe) iframe.setAttribute('dir', 'rtl');
+            }
+          }
+        }
+
+        // Apply once Tidio is ready
+        document.addEventListener('tidioChat-ready', applyTidioLang);
+
+        // Fallback: retry after 3s in case event was missed
+        setTimeout(applyTidioLang, 3000);
+      })();
+    </script>
+  </body>
+</html>
